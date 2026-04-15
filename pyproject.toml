@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feedgen-cli"
+version = "0.1.0"
+description = "Stdlib-only RSS 2.0 / Atom 1.0 generator for a directory of markdown posts with YAML frontmatter"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "SEN 合同会社" }
+]
+requires-python = ">=3.10"
+keywords = ["rss", "atom", "feed", "blog", "cli", "markdown", "frontmatter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Text Processing :: Markup",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+feedgen = "feedgen.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sen-ltd/feedgen"
+Issues = "https://github.com/sen-ltd/feedgen/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

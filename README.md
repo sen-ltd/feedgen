@@ -191,3 +191,9 @@ no network.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/generating-a-valid-rss-feed-from-scratch-in-stdlib-python-4mdk
+<!-- /sen-publish:links -->
